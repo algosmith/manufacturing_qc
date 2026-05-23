@@ -1,0 +1,32 @@
+# MediaMTX configuration for Manufacturing QC
+# RTSP cameras → WebRTC in browser
+
+logLevel: info
+logDestinations: [stdout]
+
+# API for path management
+api: yes
+apiAddress: :9997
+
+# RTSP server (ingest from cameras)
+rtsp: yes
+rtspAddress: :8554
+rtspsAddress: :8322
+
+# WebRTC (serve to browsers)
+webrtc: yes
+webrtcAddress: :8889
+
+# HLS fallback
+hls: yes
+hlsAddress: :8888
+hlsAlwaysRemux: yes
+
+# Path defaults — cameras register here by name
+# e.g. rtsp://mediamtx:8554/cam-<camera_id>
+pathDefaults:
+  source: publisher
+  readUser: ""
+  readPass: ""
+  publishUser: ""
+  publishPass: ""

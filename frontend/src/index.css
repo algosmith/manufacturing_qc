@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-notion-bg text-notion-text font-sans antialiased;
+  }
+}
+
+@layer components {
+  .stat-chip {
+    @apply flex items-center gap-1.5 px-3 py-1.5 rounded border border-notion-border text-sm;
+  }
+  .btn-ghost {
+    @apply px-3 py-1.5 rounded hover:bg-notion-hover text-notion-text-secondary text-sm transition-colors;
+  }
+  .btn-primary {
+    @apply px-3 py-1.5 rounded bg-notion-text text-white text-sm hover:opacity-90 transition-opacity;
+  }
+  .panel {
+    @apply border border-notion-border rounded bg-white;
+  }
+}
